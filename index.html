@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shinchan Fun World</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎀 SHINCHAN FUN WORLD</h1>
+
+    <nav>
+        <a href="#home" data-en="Home" data-ta="முகப்பு" data-hi="होम">Home</a>
+        <a href="#characters" data-en="Characters" data-ta="கதாபாத்திரங்கள்" data-hi="पात्र">Characters</a>
+        <a href="#videos" data-en="Videos" data-ta="வீடியோக்கள்" data-hi="वीडियो">Videos</a>
+        <a href="#game" data-en="Game" data-ta="விளையாட்டு" data-hi="खेल">Game</a>
+    </nav>
+
+    <div class="settings">
+        <select id="language">
+            <option value="en">English</option>
+            <option value="ta">தமிழ்</option>
+            <option value="hi">हिन्दी</option>
+        </select>
+
+        <select id="theme">
+            <option value="pink">Pink Theme</option>
+            <option value="blue">Blue Theme</option>
+            <option value="dark">Dark Theme</option>
+            <option value="rainbow">Rainbow Theme</option>
+        </select>
+
+        <select id="font">
+            <option value="Poppins">Poppins Font</option>
+            <option value="Comic Sans MS">Comic Font</option>
+            <option value="Arial">Arial Font</option>
+            <option value="Georgia">Georgia Font</option>
+        </select>
+    </div>
+</header>
+
+<section id="home" class="hero">
+
+    <div class="hero-text">
+        <h2 id="welcome">Welcome to Shinchan Fun World!</h2>
+
+        <p id="description">
+            Enjoy funny characters, cartoon videos,
+            voices and exciting games!
+        </p>
+
+        <a href="#characters" class="btn" id="explore">
+            Explore Characters
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img src="assets/shinchan.png" alt="Shinchan">
+    </div>
+
+</section>
+
+<section id="characters">
+
+    <h2 id="characterTitle">⭐ Cartoon Characters</h2>
+
+    <div class="character-container">
+
+        <div class="card">
+            <img src="assets/shinchan.png" alt="Shinchan">
+            <h3>Shinchan</h3>
+            <button onclick="showCharacter('shinchan')">Know More</button>
+            <button onclick="speak('Hello! I am Shinchan!')">
+                🔊 Voice
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="assets/himawari.png" alt="Himawari">
+            <h3>Himawari</h3>
+            <button onclick="showCharacter('himawari')">Know More</button>
+            <button onclick="speak('Hello! I am Himawari!')">
+                🔊 Voice
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="assets/misae.png" alt="Misae">
+            <h3>Misae</h3>
+            <button onclick="showCharacter('misae')">Know More</button>
+            <button onclick="speak('Hello! I am Misae!')">
+                🔊 Voice
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="assets/hiroshi.png" alt="Hiroshi">
+            <h3>Hiroshi</h3>
+            <button onclick="showCharacter('hiroshi')">Know More</button>
+            <button onclick="speak('Hello! I am Hiroshi!')">
+                🔊 Voice
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="assets/shiro.png" alt="Shiro">
+            <h3>Shiro</h3>
+            <button onclick="showCharacter('shiro')">Know More</button>
+            <button onclick="speak('Hello! I am Shiro!')">
+                🔊 Voice
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="assets/kazama.png" alt="Kazama">
+            <h3>Kazama</h3>
+            <button onclick="showCharacter('kazama')">Know More</button>
+            <button onclick="speak('Hello! I am Kazama!')">
+                🔊 Voice
+            </button>
+        </div>
+
+    </div>
+
+    <div id="characterInfo"></div>
+
+</section>
+
+<section id="videos">
+
+    <h2 id="videoTitle">🎬 Cartoon Video Zone</h2>
+
+    <div class="video-box">
+
+        <video controls width="100%">
+            <source src="assets/shinchan-video.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+        <p>Enjoy the Shinchan video!</p>
+
+    </div>
+
+</section>
+
+<section id="game">
+
+    <h2>🎮 Shinchan Mini Game</h2>
+
+    <p>Catch the falling snacks!</p>
+
+    <div id="gameArea">
+        <div id="player">🧒</div>
+    </div>
+
+    <h3>Score: <span id="score">0</span></h3>
+
+    <button onclick="startGame()">▶ Start Game</button>
+    <button onclick="movePlayer(-1)">⬅️</button>
+    <button onclick="movePlayer(1)">➡️</button>
+
+</section>
+
+<section id="quiz">
+
+    <h2>🧠 Shinchan Quiz</h2>
+
+    <p id="question">Who is Shinchan's younger sister?</p>
+
+    <button onclick="checkAnswer('Himawari')">Himawari</button>
+    <button onclick="checkAnswer('Misae')">Misae</button>
+    <button onclick="checkAnswer('Shiro')">Shiro</button>
+
+    <h3 id="quizResult"></h3>
+
+</section>
+
+<footer>
+    <h3>🎀 Shinchan Fun World</h3>
+    <p>Enjoy • Play • Laugh • Explore</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
